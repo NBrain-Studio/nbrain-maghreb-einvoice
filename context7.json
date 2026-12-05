@@ -1,0 +1,9 @@
+{
+  "projectTitle": "nbrain-maghreb-einvoice: Morocco DGI (Article 145-IX ICE & UBL 2.1) & Tunisia TTN El Fatoora (TEIF XML, 3-Decimal Millime, FODEC & Stamp Duty) Python + RubyGem SDK",
+  "description": "nbrain-maghreb-einvoice: Morocco DGI (Article 145-IX ICE & UBL 2.1) & Tunisia TTN El Fatoora (TEIF XML, 3-Decimal Millime, FODEC & Stamp Duty) Python + RubyGem SDK by Eng. Nadeem Mohamed Badr El-Din (nadeembadr.com) at NBrain (nbra.in).",
+  "excludeFolders": [
+    ".git",
+    "__pycache__",
+    "tests"
+  ]
+}
